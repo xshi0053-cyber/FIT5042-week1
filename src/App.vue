@@ -1,20 +1,17 @@
-<script setup></script>
-
 <template>
-  <div class="my-name">
-    <h1>Hello, my name is Bill!</h1>
+  <div id="app">
+    <img alt="Vue logo" src="./assets/logo.png" />
+    <MyName />
   </div>
 </template>
 
-<script>
-export default {
-  name: 'MyName',
-}
+<script setup>
+import MyName from './components/MyName.vue'
 </script>
 
-<style scoped>
-.my-name {
+<style>
+#app {
   text-align: center;
-  color: #42b983;
+  margin-top: 40px;
 }
 </style>
